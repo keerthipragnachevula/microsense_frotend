@@ -1,0 +1,35 @@
+name: microsense_app
+description: MicroSense — scan barcodes/labels and get an explainable microplastic risk verdict.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Networking
+  http: ^1.2.1
+
+  # Barcode + OCR (ML Kit)
+  google_mlkit_barcode_scanning: ^0.11.0
+  google_mlkit_text_recognition: ^0.13.0
+
+  # Camera / gallery
+  camera: ^0.10.6
+  image_picker: ^1.1.2
+
+  # State + local storage
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
